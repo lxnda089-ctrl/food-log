@@ -1,0 +1,25 @@
+{
+  "id": "/food-log/",
+  "name": "FOOD LOG",
+  "short_name": "FOOD LOG",
+  "lang": "de",
+  "start_url": "/food-log/",
+  "scope": "/food-log/",
+  "display": "standalone",
+  "theme_color": "#121212",
+  "background_color": "#121212",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
