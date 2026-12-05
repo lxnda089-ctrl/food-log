@@ -1,6 +1,6 @@
-const cacheName = 'food-log-shell-eaa7b97fda3a8894',
+const cacheName = 'food-log-shell-3f205855ee6d7ad4',
   root = self.registration.scope,
-  assets = [".nojekyll","assets/esm-iPjrJSYw.js","assets/index-B-YuUkoE.css","assets/index-CcV_Lx8S.js","icon-180.png","icon-192.png","icon-512.png","index.html","logo.svg","manifest.webmanifest"].map((p) => new URL(p, root).href)
+  assets = [".nojekyll","assets/esm-iPjrJSYw.js","assets/index-CeQ5HLVE.css","assets/index-DvhQeWz4.js","icon-180.png","icon-192.png","icon-512.png","index.html","logo.svg","manifest.webmanifest"].map((p) => new URL(p, root).href)
 self.addEventListener('install', (e) =>
   e.waitUntil(
     caches
